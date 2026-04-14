@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurora Estética & Beleza - Experiência premium em cortes, coloração e estética facial em Fortaleza.">
+    <title>Aurora | Estética & Beleza Premium</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navegação -->
+    <header>
+        <nav class="container">
+            <div class="logo">AURORA</div>
+            <ul class="nav-links">
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Localização</a></li>
+                <li><a href="#contato" class="btn-nav">Agendar Horário</a></li>
+            </ul>
+            <div class="menu-mobile"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content animate-up">
+            <h1>Realce sua beleza com <br><span>quem entende de você</span></h1>
+            <p>Cortes, coloração e cuidados premium em um ambiente exclusivo e sofisticado.</p>
+            <a href="https://wa.me/5585999999999" target="_blank" class="btn-cta">Agendar agora no WhatsApp <i class="fab fa-whatsapp"></i></a>
+        </div>
+    </section>
+
+    <!-- 2. Sessão de Serviços (Cards Pequenos e Clicáveis) -->
+    <section id="servicos" class="section-padding">
+        <div class="container">
+            <h2 class="section-title animate-up">Nossas Especialidades</h2>
+            <p class="text-center animate-up" style="margin-top: -40px; margin-bottom: 40px; color: var(--gold);">Clique em um serviço para agendar</p>
+            <div class="servicos-grid four-cols">
+                <div class="card-servico animate-up clickable-card" data-service="Cabelos">
+                    <div class="img-wrapper">
+                        <img src="imagens/cabelos/iluminadas.jpg" alt="Cabelos">
+                    </div>
+                    <div class="card-body">
+                        <h3>Cabelos</h3>
+                        <span class="highlight">Agendar Agora</span>
+                    </div>
+                </div>
+                <div class="card-servico animate-up clickable-card" data-service="Estética Facial">
+                    <div class="img-wrapper">
+                        <img src="imagens/estetica facial e make/estetica facial.jpg" alt="Estética Facial">
+                    </div>
+                    <div class="card-body">
+                        <h3>Estética Facial</h3>
+                        <span class="highlight">Agendar Agora</span>
+                    </div>
+                </div>
+                <div class="card-servico animate-up clickable-card" data-service="Manicure e Pedicure">
+                    <div class="img-wrapper">
+                        <img src="imagens/manicure e pedicure/manicure.jpg" alt="Manicure e Pedicure">
+                    </div>
+                    <div class="card-body">
+                        <h3>Manicure & Pedicure</h3>
+                        <span class="highlight">Agendar Agora</span>
+                    </div>
+                </div>
+                <div class="card-servico animate-up clickable-card" data-service="Maquiagem">
+                    <div class="img-wrapper">
+                        <img src="imagens/estetica facial e make/797ff505a540edec23da7fb8c39e2c89.jpg" alt="Maquiagem">
+                    </div>
+                    <div class="card-body">
+                        <h3>Maquiagem</h3>
+                        <span class="highlight">Agendar Agora</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Agendamento (Novo Fluxo) -->
+    <section id="agendamento" class="section-padding bg-black text-white">
+        <div class="container">
+            <h2 class="section-title gold">Agende sua Experiência</h2>
+            
+            <div class="booking-wizard animate-up">
+                <!-- Barra de Progresso -->
+                <div class="steps-bar">
+                    <div class="step active" data-step="1">1<span>Serviço</span></div>
+                    <div class="step" data-step="2">2<span>Profissional</span></div>
+                    <div class="step" data-step="3">3<span>Data & Hora</span></div>
+                    <div class="step" data-step="4">4<span>Confirmação</span></div>
+                </div>
+
+                <!-- Conteúdo das Etapas -->
+                <div class="wizard-content">
+                    <!-- Etapa 1: Serviço -->
+                    <div class="step-content active" id="step1">
+                        <h3>Selecione o Serviço</h3>
+                        <div class="options-grid" id="services-options">
+                            <!-- Cabelos (Exemplo) -->
+                            <label class="option-card" data-category="Cabelos">
+                                <input type="radio" name="service" value="Corte Feminino">
+                                <div class="option-info">
+                                    <strong>Corte Feminino</strong>
+                                    <span>1h | R$ 120,00</span>
+                                </div>
+                            </label>
+
+                            <!-- Estética Facial -->
+                            <label class="option-card" data-category="Estética Facial">
+                                <input type="radio" name="service" value="Design de sobrancelha e henna">
+                                <div class="option-info">
+                                    <strong>Design de sobrancelha e henna</strong>
+                                    <span>40min | R$ 55,00</span>
+                                </div>
+                            </label>
+                            <label class="option-card" data-category="Estética Facial">
+                                <input type="radio" name="service" value="Design de sobrancelhas">
+                                <div class="option-info">
+                                    <strong>Design de sobrancelhas</strong>
+                                    <span>30min | R$ 40,00</span>
+                                </div>
+                            </label>
+                            <label class="option-card" data-category="Estética Facial">
+                                <input type="radio" name="service" value="Epilação do buço">
+                                <div class="option-info">
+                                    <strong>Epilação do buço</strong>
+                                    <span>30min | a partir de R$ 20,00</span>
+                                </div>
+                            </label>
+
+                            <!-- Manicure e Pedicure -->
+                            <label class="option-card" data-category="Manicure e Pedicure">
+                                <input type="radio" name="service" value="Pé e Mão">
+                                <div class="option-info">
+                                    <strong>Pé e Mão</strong>
+                                    <span>1h 30min | R$ 70,00</span>
+                                </div>
+                            </label>
+
+                            <!-- Maquiagem -->
+                            <label class="option-card" data-category="Maquiagem">
+                                <input type="radio" name="service" value="Maquiagem express">
+                                <div class="option-info">
+                                    <strong>Maquiagem express</strong>
+                                    <span>1h | a partir de R$ 120,00</span>
+                                </div>
+                            </label>
+                            <label class="option-card" data-category="Maquiagem">
+                                <input type="radio" name="service" value="Maquiagem social">
+                                <div class="option-info">
+                                    <strong>Maquiagem social</strong>
+                                    <span>1h | a partir de R$ 150,00</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Etapa 2: Profissional -->
+                    <div class="step-content" id="step2">
+                        <h3>Escolha a Profissional</h3>
+                        <div class="options-grid">
+                            <label class="option-card prof">
+                                <input type="radio" name="professional" value="Ana Silva">
+                                <img src="imagens/profissionais/2c6138473df99f513f4d872f1eb476c0.jpg" alt="Ana">
+                                <div class="option-info">Ana Silva</div>
+                            </label>
+                            <label class="option-card prof">
+                                <input type="radio" name="professional" value="Carla Santos">
+                                <img src="imagens/profissionais/5b3ab273fa56cc611b008746a6a727f8.jpg" alt="Carla">
+                                <div class="option-info">Carla Santos</div>
+                            </label>
+                            <label class="option-card prof">
+                                <input type="radio" name="professional" value="Juliana Lima">
+                                <img src="imagens/profissionais/88012ff964f38f9312578b1a4a016546.jpg" alt="Juliana">
+                                <div class="option-info">Juliana Lima</div>
+                            </label>
+                            <label class="option-card prof">
+                                <input type="radio" name="professional" value="Patrícia Melo">
+                                <img src="imagens/profissionais/c2f3677b00ecf8e9457873ac965fbcaf.jpg" alt="Patrícia">
+                                <div class="option-info">Patrícia Melo</div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Etapa 3: Data e Hora -->
+                    <div class="step-content" id="step3">
+                        <h3>Escolha Data e Hora</h3>
+                        <div class="datetime-selectors">
+                            <input type="date" id="booking-date" class="input-premium">
+                            <div class="time-grid">
+                                <label class="time-option"><input type="radio" name="time" value="09:00"> 09:00</label>
+                                <label class="time-option"><input type="radio" name="time" value="10:00"> 10:00</label>
+                                <label class="time-option"><input type="radio" name="time" value="11:00"> 11:00</label>
+                                <label class="time-option"><input type="radio" name="time" value="14:00"> 14:00</label>
+                                <label class="time-option"><input type="radio" name="time" value="15:00"> 15:00</label>
+                                <label class="time-option"><input type="radio" name="time" value="16:00"> 16:00</label>
+                                <label class="time-option"><input type="radio" name="time" value="17:00"> 17:00</label>
+                                <label class="time-option"><input type="radio" name="time" value="18:00"> 18:00</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Etapa 4: Confirmação -->
+                    <div class="step-content" id="step4">
+                        <h3>Resumo do Agendamento</h3>
+                        <div id="booking-summary" class="summary-box">
+                            <!-- Preenchido via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botões de Navegação -->
+                <div class="wizard-buttons">
+                    <button id="prevBtn" class="btn-outline-white" style="display:none;">Voltar</button>
+                    <button id="nextBtn" class="btn-cta">Próximo</button>
+                    <button id="finishBtn" class="btn-cta" style="display:none;">Confirmar e Enviar WhatsApp <i class="fab fa-whatsapp"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Sessão de Depoimentos -->
+    <section id="depoimentos" class="section-padding bg-black text-white">
+        <div class="container">
+            <h2 class="section-title gold">O que nossas clientes dizem</h2>
+            <div class="depoimentos-grid">
+                <div class="depoimento animate-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"Experiência maravilhosa! O atendimento é impecável e o resultado do meu loiro superou todas as expectativas."</p>
+                    <span class="cliente">- Mariana Silva</span>
+                </div>
+                <div class="depoimento animate-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"Ambiente sofisticado e profissionais que realmente entendem do que fazem. Me senti uma rainha."</p>
+                    <span class="cliente">- Beatriz Costa</span>
+                </div>
+                <div class="depoimento animate-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"O melhor corte que já fiz na vida. O visagismo fez toda a diferença na minha autoestima."</p>
+                    <span class="cliente">- Juliana Meireles</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CTA Intermediário -->
+    <section class="cta-banner">
+        <div class="container animate-up">
+            <h2>Agende seu horário e sinta a diferença</h2>
+            <a href="https://wa.me/5585999999999" target="_blank" class="btn-cta">Falar no WhatsApp <i class="fab fa-whatsapp"></i></a>
+        </div>
+    </section>
+
+    <!-- 5. Sessão Sobre Nós -->
+    <section id="sobre" class="section-padding">
+        <div class="container grid-sobre">
+            <div class="sobre-img animate-up">
+                <img src="imagens/profissionais/f7195c3df04e965cdd84032756d913e8.jpg" alt="Nossa Equipe">
+            </div>
+            <div class="sobre-texto animate-up">
+                <span class="subtitle">Luxo & Expertise</span>
+                <h2>Sua melhor versão começa aqui</h2>
+                <p>No Aurora, unimos alta tecnologia cosmética a um atendimento humanizado e exclusivo. Nossa missão é proporcionar não apenas um serviço, mas uma experiência de renovação e cuidado pessoal.</p>
+                <ul class="features">
+                    <li><i class="fas fa-check-circle"></i> Profissionais Especializados</li>
+                    <li><i class="fas fa-check-circle"></i> Produtos de Alta Performance</li>
+                    <li><i class="fas fa-check-circle"></i> Ambiente Seguro e Elegante</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Localização e Contato -->
+    <section id="contato" class="section-padding bg-soft">
+        <div class="container grid-contato">
+            <div class="contato-info animate-up">
+                <h2>Onde Estamos</h2>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Dom Luís, 1200 - Aldeota, Fortaleza - CE</p>
+                <p><i class="fas fa-clock"></i> Terça a Sábado: 09h às 19h</p>
+                <p><i class="fab fa-whatsapp"></i> (85) 99999-9999</p>
+                <a href="https://wa.me/5585999999999" class="btn-outline">Ver no Google Maps</a>
+            </div>
+            <div class="mapa animate-up">
+                <!-- Placeholder para Mapa -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.355152562479!2d-38.489110!3d-3.7327!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM8KwNDMnNTcuOCJTIDM4wrAyOScyMC44Ilc!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CTA Final -->
+    <section class="final-cta section-padding bg-black text-white text-center">
+        <div class="container animate-up">
+            <h2>Seu momento de beleza começa aqui</h2>
+            <p>Clique abaixo para garantir seu horário exclusivo.</p>
+            <a href="https://wa.me/5585999999999" target="_blank" class="btn-cta large">Agendar Agora</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="logo">AURORA</div>
+            <p>&copy; 2026 Aurora Estética & Beleza. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>-fixed" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>s="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
